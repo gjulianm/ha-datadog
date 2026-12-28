@@ -8,11 +8,18 @@ The official integration sends a value only when the entity state changes. This 
 
 ## Install
 
-Home Assistant loads `custom_components/datadog` in place of the built-in integration.
+Home Assistant loads `custom_components/datadog` in place of the built-in integration. On Home Assistant 2026.12 this can be installed from the UI.
 
-1. Copy `custom_components/datadog` into the Home Assistant configuration directory.
-2. Restart Home Assistant.
-3. Open the existing Datadog integration options and set the interval if 60 seconds is not what you want.
+1. Open Settings > Marketplace.
+2. Select Add from link. Connect GitHub if Marketplace asks.
+3. Enter `https://github.com/gjulianm/ha-datadog` and add it as an integration.
+4. Open the repository, select Install, and confirm that it replaces the built-in Datadog integration.
+5. Restart Home Assistant when Marketplace asks. The built-in Datadog integration is already loaded, so the replacement starts after the restart.
+6. Open the existing Datadog integration options and set the interval if 60 seconds is not what you want.
+
+This repository is not in the Marketplace catalog, because it replaces a built-in integration. Add it from the link above.
+
+Manual install still works: copy `custom_components/datadog` into the Home Assistant configuration directory and restart.
 
 The existing Datadog config entry keeps its host, port, prefix, and sample rate. An entry created by the official integration does not store an interval, so the first restart uses 60 seconds.
 
