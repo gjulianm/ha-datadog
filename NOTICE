@@ -1,0 +1,5 @@
+This repository is a modified copy of the Datadog integration from Home Assistant core, tag 2026.12.3:
+
+https://github.com/home-assistant/core/tree/2026.12.3/homeassistant/components/datadog
+
+The copied files were changed to re-send current entity values on a configurable interval.

@@ -1,0 +1,15 @@
+{
+  "domain": "datadog",
+  "name": "Datadog",
+  "categories": ["computers_network.monitoring"],
+  "codeowners": [],
+  "config_flow": true,
+  "connectivity": ["network"],
+  "documentation": "https://github.com/gjulianm/ha-datadog",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/gjulianm/ha-datadog/issues",
+  "loggers": ["datadog"],
+  "requirements": ["datadog==0.52.1"],
+  "version": "1.0.0"
+}
